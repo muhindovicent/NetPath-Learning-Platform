@@ -1,3 +1,10 @@
+.git\
 .env
 .env*
 ! .env.example
+package.json
+prisma\
+src\
+docs\
+DATABASE_URL="postgresql://neondb_owner:npg_jJtY21CcUvhu@ep-hidden-bar-bgf4qp4q-pooler.c-9.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+DATABASE_URL_UNPOOLED="postgresql://neondb_owner:npg_jJtY21CcUvhu@ep-hidden-bar-bgf4qp4q.c-9.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
